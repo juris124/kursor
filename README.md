@@ -1,1 +1,1 @@
-# kursor
+# Repozitorijs cursor projektiem
